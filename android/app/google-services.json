@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "548277455230",
+    "project_id": "food-check-40ea9",
+    "storage_bucket": "food-check-40ea9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548277455230:android:c5da98a0747bc8eb738b2f",
+        "android_client_info": {
+          "package_name": "com.example.food_check"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYZTgg-albUevnzo1GGsHfhzgYoMn9oUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
